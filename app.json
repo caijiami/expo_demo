@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "expo_template",
-    "slug": "expo_template",
+    "name": "temp_expo",
+    "slug": "expotemplate",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -12,7 +12,8 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.caijiami.temp-expo"
     },
     "android": {
       "adaptiveIcon": {
@@ -24,6 +25,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "dbfeb4fb-e070-49c3-b795-7ebd108c28c2"
+      }
+    },
+    "owner": "caijiami"
   }
 }
